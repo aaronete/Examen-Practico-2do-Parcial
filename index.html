@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisis Estadistico - Deportes de Raqueta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Analisis Estadistico</h1>
+        <p class="subtitulo">Deportes de Raqueta: Badminton, Tenis, Squash y Padel</p>
+        <p class="descripcion">
+            Este informe presenta el analisis estadistico de 29 jugadores de cuatro deportes de raqueta.
+            Se analizan variables como velocidad de golpe, peso y altura, calculando frecuencias,
+            medidas de tendencia central y representaciones graficas.
+        </p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Datos recopilados</h2>
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Deporte</th>
+                            <th>Velocidad golpe (km/h)</th>
+                            <th>Peso (kg)</th>
+                            <th>Altura (cm)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+        <tr>
+            <td>Bádminton</td>
+            <td>320</td>
+            <td>68</td>
+            <td>175</td>
+        </tr>
+        <tr>
+            <td>Bádminton</td>
+            <td>295</td>
+            <td>72</td>
+            <td>180</td>
+        </tr>
+        <tr>
+            <td>Bádminton</td>
+            <td>310</td>
+            <td>65</td>
+            <td>170</td>
+        </tr>
+        <tr>
+            <td>Bádminton</td>
+            <td>330</td>
+            <td>70</td>
+            <td>178</td>
+        </tr>
+        <tr>
+            <td>Bádminton</td>
+            <td>285</td>
+            <td>60</td>
+            <td>165</td>
+        </tr>
+        <tr>
+            <td>Bádminton</td>
+            <td>340</td>
+            <td>75</td>
+            <td>182</td>
+        </tr>
+        <tr>
+            <td>Bádminton</td>
+            <td>300</td>
+            <td>67</td>
+            <td>172</td>
+        </tr>
+        <tr>
+            <td>Bádminton</td>
+            <td>315</td>
+            <td>66</td>
+            <td>171</td>
+        </tr>
+        <tr>
+            <td>Tenis</td>
+            <td>210</td>
+            <td>85</td>
+            <td>188</td>
+        </tr>
+        <tr>
+            <td>Tenis</td>
+            <td>225</td>
+            <td>80</td>
+            <td>185</td>
+        </tr>
+        <tr>
+            <td>Tenis</td>
+            <td>195</td>
+            <td>78</td>
+            <td>183</td>
+        </tr>
+        <tr>
+            <td>Tenis</td>
+            <td>230</td>
+            <td>90</td>
+            <td>190</td>
+        </tr>
+        <tr>
+            <td>Tenis</td>
+            <td>205</td>
+            <td>82</td>
+            <td>186</td>
+        </tr>
+        <tr>
+            <td>Tenis</td>
+            <td>220</td>
+            <td>77</td>
+            <td>181</td>
+        </tr>
+        <tr>
+            <td>Tenis</td>
+            <td>215</td>
+            <td>88</td>
+            <td>189</td>
+        </tr>
+        <tr>
+            <td>Tenis</td>
+            <td>200</td>
+            <td>84</td>
+            <td>187</td>
+        </tr>
+        <tr>
+            <td>Squash</td>
+            <td>175</td>
+            <td>73</td>
+            <td>177</td>
+        </tr>
+        <tr>
+            <td>Squash</td>
+            <td>190</td>
+            <td>70</td>
+            <td>174</td>
+        </tr>
+        <tr>
+            <td>Squash</td>
+            <td>165</td>
+            <td>68</td>
+            <td>171</td>
+        </tr>
+        <tr>
+            <td>Squash</td>
+            <td>180</td>
+            <td>75</td>
+            <td>179</td>
+        </tr>
+        <tr>
+            <td>Squash</td>
+            <td>170</td>
+            <td>72</td>
+            <td>176</td>
+        </tr>
+        <tr>
+            <td>Squash</td>
+            <td>185</td>
+            <td>69</td>
+            <td>173</td>
+        </tr>
+        <tr>
+            <td>Pádel</td>
+            <td>140</td>
+            <td>80</td>
+            <td>176</td>
+        </tr>
+        <tr>
+            <td>Pádel</td>
+            <td>155</td>
+            <td>76</td>
+            <td>174</td>
+        </tr>
+        <tr>
+            <td>Pádel</td>
+            <td>130</td>
+            <td>83</td>
+            <td>178</td>
+        </tr>
+        <tr>
+            <td>Pádel</td>
+            <td>145</td>
+            <td>79</td>
+            <td>175</td>
+        </tr>
+        <tr>
+            <td>Pádel</td>
+            <td>160</td>
+            <td>74</td>
+            <td>172</td>
+        </tr>
+        <tr>
+            <td>Pádel</td>
+            <td>135</td>
+            <td>81</td>
+            <td>177</td>
+        </tr>
+        <tr>
+            <td>Pádel</td>
+            <td>150</td>
+            <td>77</td>
+            <td>173</td>
+        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Tabla de Frecuencias</h2>
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Deporte</th>
+                            <th>Frec. Absoluta</th>
+                            <th>Frec. Relativa</th>
+                            <th>Frec. Acumulada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+        <tr>
+            <td>Bádminton</td>
+            <td>8</td>
+            <td>27.59%</td>
+            <td>8</td>
+        </tr>
+        <tr>
+            <td>Pádel</td>
+            <td>7</td>
+            <td>24.14%</td>
+            <td>15</td>
+        </tr>
+        <tr>
+            <td>Squash</td>
+            <td>6</td>
+            <td>20.69%</td>
+            <td>21</td>
+        </tr>
+        <tr>
+            <td>Tenis</td>
+            <td>8</td>
+            <td>27.59%</td>
+            <td>29</td>
+        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Medidas de Tendencia Central</h2>
+            <p class="nota">Moda del deporte mas frecuente: <strong>Bádminton</strong></p>
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Variable</th>
+                            <th>Media</th>
+                            <th>Mediana</th>
+                            <th>Moda</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+        <tr>
+            <td>Velocidad de golpe (km/h)</td>
+            <td>216.38</td>
+            <td>200.0</td>
+            <td>130</td>
+        </tr>
+        <tr>
+            <td>Peso (kg)</td>
+            <td>75.31</td>
+            <td>75.0</td>
+            <td>68</td>
+        </tr>
+        <tr>
+            <td>Altura (cm)</td>
+            <td>177.83</td>
+            <td>177.0</td>
+            <td>171</td>
+        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Graficas</h2>
+
+            <div class="grafica-bloque">
+                <h3>Grafica de barras - Frecuencias absolutas</h3>
+                <img src="graficas/barras_frecuencia_absoluta.png" alt="Grafica de barras frecuencias absolutas">
+            </div>
+
+            <div class="grafica-bloque">
+                <h3>Diagrama de pastel - Frecuencias relativas</h3>
+                <img src="graficas/pastel_frecuencia_relativa.png" alt="Diagrama de pastel frecuencias relativas">
+            </div>
+
+            <div class="grafica-bloque">
+                <h3>Poligono de frecuencias acumuladas</h3>
+                <img src="graficas/poligono_frecuencia_acumulada.png" alt="Poligono de frecuencias acumuladas">
+            </div>
+
+            <div class="grafica-bloque">
+                <h3>Poligono de frecuencias - Velocidad de golpe</h3>
+                <img src="graficas/poligono_frecuencia_velocidad.png" alt="Poligono de frecuencias velocidad">
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Examen Practico - Analisis de deportes de raqueta</p>
+    </footer>
+
+</body>
+</html>
